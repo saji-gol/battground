@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.arch-battery" path="/org/gnome/shell/extensions/arch-battery/">
+
+    <key name="logo-file" type="s"><default>''</default><summary>Custom SVG logo file (empty = built-in Arch)</summary></key>
+    <key name="logo-size" type="d"><default>66.7</default><range min="20" max="100"/><summary>Logo size, percent of the smaller screen side</summary></key>
+
+    <key name="bg-transparent" type="b"><default>false</default><summary>Do not paint a background (show the normal wallpaper)</summary></key>
+    <key name="bg-color" type="s"><default>'#0f1115'</default><summary>Background color</summary></key>
+    <key name="empty-color" type="s"><default>'#2a2e37'</default><summary>Color of the unfilled part of the logo</summary></key>
+    <key name="color-charge" type="s"><default>'#22c55e'</default><summary>Color while charging</summary></key>
+    <key name="color-full" type="s"><default>'#22c55e'</default><summary>Color when full or not charging</summary></key>
+    <key name="color-battery" type="s"><default>'#e11d2e'</default><summary>Color on battery</summary></key>
+    <key name="color-low" type="s"><default>'#e11d2e'</default><summary>Color on low battery</summary></key>
+
+    <key name="wave-charge" type="b"><default>true</default><summary>Waves while charging</summary></key>
+    <key name="wave-full" type="b"><default>false</default><summary>Waves when full</summary></key>
+    <key name="wave-battery" type="b"><default>false</default><summary>Waves on battery</summary></key>
+    <key name="pulse-low" type="b"><default>true</default><summary>Pulse on low battery</summary></key>
+    <key name="low-threshold" type="i"><default>20</default><range min="1" max="99"/><summary>Low battery threshold (percent)</summary></key>
+    <key name="wave-period" type="d"><default>2.0</default><range min="0.5" max="10.0"/><summary>Seconds per wave cycle</summary></key>
+    <key name="wave-height" type="d"><default>2.5</default><range min="0.5" max="10.0"/><summary>Wave height, percent of logo height</summary></key>
+    <key name="adaptive-performance" type="b"><default>true</default><summary>Automatically lower quality when the desktop becomes slow</summary></key>
+    <key name="fps" type="i"><default>30</default><range min="5" max="60"/><summary>Animation frame rate</summary></key>
+
+    <key name="shadow-enabled" type="b"><default>false</default><summary>Draw a shadow behind the logo</summary></key>
+    <key name="shadow-color" type="s"><default>'#000000'</default><summary>Shadow color</summary></key>
+    <key name="shadow-opacity" type="d"><default>0.6</default><range min="0.0" max="1.0"/><summary>Shadow intensity</summary></key>
+    <key name="shadow-blur" type="d"><default>16.0</default><range min="0.0" max="80.0"/><summary>Shadow blur in pixels</summary></key>
+    <key name="shadow-x" type="d"><default>0.0</default><range min="-100.0" max="100.0"/><summary>Shadow horizontal offset in pixels</summary></key>
+    <key name="shadow-y" type="d"><default>8.0</default><range min="-100.0" max="100.0"/><summary>Shadow vertical offset in pixels</summary></key>
+
+    <key name="show-text" type="b"><default>true</default><summary>Show the percentage text</summary></key>
+    <key name="text-color" type="s"><default>'#8b909c'</default><summary>Text color</summary></key>
+    <key name="text-font" type="s"><default>'sans-serif'</default><summary>Text font family</summary></key>
+    <key name="text-bold" type="b"><default>false</default><summary>Bold text</summary></key>
+    <key name="text-italic" type="b"><default>false</default><summary>Italic text</summary></key>
+    <key name="text-size" type="d"><default>4.4</default><range min="1.0" max="20.0"/><summary>Text size, percent of screen height</summary></key>
+
+    <key name="logo-preset" type="s"><default>'archlinux'</default><summary>Bundled logo (file name without .svg in the logos folder)</summary></key>
+
+    <key name="auto-color" type="b"><default>false</default><summary>Color by battery percentage while on battery</summary></key>
+    <key name="auto-mid-threshold" type="i"><default>50</default><range min="2" max="99"/><summary>Below this percentage the color becomes the middle color</summary></key>
+    <key name="color-auto-mid" type="s"><default>'#eab308'</default><summary>Middle color for automatic coloring</summary></key>
+    <key name="color-auto-high" type="s"><default>'#22c55e'</default><summary>High color for automatic coloring</summary></key>
+
+    <key name="gradient" type="b"><default>false</default><summary>Vertical gradient on the filled part</summary></key>
+    <key name="gradient-strength" type="d"><default>0.35</default><range min="0.0" max="0.9"/><summary>Gradient strength</summary></key>
+
+    <key name="bubbles" type="b"><default>false</default><summary>Bubbles while charging</summary></key>
+    <key name="bubble-count" type="i"><default>14</default><range min="1" max="40"/><summary>Number of bubbles</summary></key>
+
+    <key name="glow" type="b"><default>false</default><summary>Glow around the logo in the state color</summary></key>
+    <key name="glow-intensity" type="d"><default>0.5</default><range min="0.0" max="1.0"/><summary>Glow intensity</summary></key>
+    <key name="glow-size" type="d"><default>24.0</default><range min="0.0" max="120.0"/><summary>Glow size in pixels</summary></key>
+
+    <key name="transition-ms" type="i"><default>0</default><range min="0" max="3000"/><summary>Smooth transition time in milliseconds (0 = instant)</summary></key>
+
+    <key name="notify-low" type="b"><default>false</default><summary>Notify at low battery levels</summary></key>
+    <key name="notify-low-levels" type="s"><default>'20,10,5'</default><summary>Comma separated percentages for low battery notifications</summary></key>
+    <key name="notify-limit" type="b"><default>false</default><summary>Notify when charging reaches a limit</summary></key>
+    <key name="notify-limit-level" type="i"><default>80</default><range min="1" max="100"/><summary>Charge limit percentage</summary></key>
+    <key name="notify-full" type="b"><default>false</default><summary>Notify when the battery is full</summary></key>
+    <key name="notify-plug" type="b"><default>false</default><summary>Notify when the charger is connected or disconnected</summary></key>
+
+    <key name="night-dim" type="b"><default>false</default><summary>Dim the screen area at night</summary></key>
+    <key name="night-start" type="i"><default>22</default><range min="0" max="23"/><summary>Night starts at this hour</summary></key>
+    <key name="night-end" type="i"><default>6</default><range min="0" max="23"/><summary>Night ends at this hour</summary></key>
+    <key name="night-amount" type="d"><default>0.4</default><range min="0.0" max="0.9"/><summary>Dimming amount</summary></key>
+
+    <key name="monitor-mode" type="s"><default>'all'</default><summary>Monitors to draw on: all, primary or secondary</summary></key>
+
+    <key name="show-time" type="b"><default>false</default><summary>Show time remaining under the percentage</summary></key>
+    <key name="show-clock" type="b"><default>false</default><summary>Show the clock under the percentage</summary></key>
+    <key name="show-date" type="b"><default>false</default><summary>Show the date under the percentage</summary></key>
+    <key name="show-temp" type="b"><default>false</default><summary>Show battery temperature under the percentage</summary></key>
+    <key name="show-health" type="b"><default>false</default><summary>Show battery health under the percentage</summary></key>
+    <key name="clock-24h" type="b"><default>true</default><summary>24 hour clock</summary></key>
+    <key name="date-jalali" type="b"><default>false</default><summary>Use the Persian (Jalali) calendar for the date</summary></key>
+    <key name="info-size" type="d"><default>2.6</default><range min="1.0" max="12.0"/><summary>Size of the info lines, percent of screen height</summary></key>
+
+    <key name="texts" type="s"><default>'[]'</default><summary>Custom text items as JSON</summary></key>
+
+  </schema>
+</schemalist>

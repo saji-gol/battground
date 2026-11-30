@@ -1,0 +1,7 @@
+{
+  "uuid": "battery-background@local",
+  "name": "Battground",
+  "description": "Distro logo that fills with the battery level; waves while charging. Customizable.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.battground"
+}
