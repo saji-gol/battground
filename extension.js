@@ -400,6 +400,7 @@ export default class ArchBatteryExtension extends Extension {
             }
             this._disp = null;
             this._build();
+            this._queueRepaint();
             this._updateAnim();
         });
         this._pollId = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 500, () => {
