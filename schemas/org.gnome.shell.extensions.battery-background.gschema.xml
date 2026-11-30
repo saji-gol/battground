@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <schema id="org.gnome.shell.extensions.arch-battery" path="/org/gnome/shell/extensions/arch-battery/">
+  <schema id="org.gnome.shell.extensions.battground" path="/org/gnome/shell/extensions/battground/">
 
     <key name="logo-file" type="s"><default>''</default><summary>Custom SVG logo file (empty = built-in Arch)</summary></key>
     <key name="logo-size" type="d"><default>66.7</default><range min="20" max="100"/><summary>Logo size, percent of the smaller screen side</summary></key>
