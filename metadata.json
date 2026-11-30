@@ -1,5 +1,5 @@
 {
-  "uuid": "battery-background@local",
+  "uuid": "battground@local",
   "name": "Battground",
   "description": "Distro logo that fills with the battery level; waves while charging. Customizable.",
   "shell-version": ["51"],
