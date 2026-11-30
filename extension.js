@@ -227,7 +227,7 @@ function loadLogo(file) {
             return fallback();
         return makeLogo(ds.flatMap(d => parsePath(d)));
     } catch (e) {
-        console.error(`arch-battery: cannot load logo ${file}: ${e}`);
+        console.error(`battground: cannot load logo ${file}: ${e}`);
         return fallback();
     }
 }
@@ -598,7 +598,7 @@ export default class ArchBatteryExtension extends Extension {
                     Main.notify('Charger disconnected', `${pct}%`);
             }
         } catch (e) {
-            console.error(`arch-battery: notify failed: ${e}`);
+            console.error(`battground: notify failed: ${e}`);
         }
     }
 
@@ -830,7 +830,7 @@ export default class ArchBatteryExtension extends Extension {
         } else {
             return;
         }
-        console.warn(`arch-battery: shell is slow (frame ${ema.toFixed(0)} ms, wanted ${interval} ms): ${what}`);
+        console.warn(`battground: shell is slow (frame ${ema.toFixed(0)} ms, wanted ${interval} ms): ${what}`);
         this._updateAnim();
     }
 
